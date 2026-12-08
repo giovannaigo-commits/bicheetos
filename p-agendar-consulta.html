@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bicheetos - Cuidados que fazem bem</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body>
+
+
+  <!-- cabeçalho-->
+  <header class="top-header">
+      <div class="container header-content">
+        <div class="logo-area">
+
+          <img src="assets/img/logo.jpg" alt="Logo Bicheetos" class="logo-icon">
+          <div class="logo-text">
+            <h1>Bicheetos</h1>
+            <span>Cuidados que fazem bem</span>
+          </div>
+        </div>
+
+        <nav class="main-nav">
+          <a href="#" class="active">Agendar</a>
+        </nav>
+      </div>
+    </header>
+
+
+
+    <!-- barra de nav -->
+    <nav class="sub-nav">
+      <div class="container">
+        <ul>
+          <li><a href="index.html">Home</a></li>  
+          <li><a href="p-produtos.html">Nossos Produtos</a></li>
+          <li><a href="p-petvet.html">Bem-Estar Animal</a></li>
+          <li><a href="p-pag-adocao.html">Adoção de Pets</a></li>
+          <li><a href="p-pag-form-doacao.html">Doação de Pets</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="topo">
+      
+      <!-- texto comercial -->
+      <div class="comercial-texto">
+        <h1>Agendamento médico</h1>
+        <p>A saúde dos nossos companheiros merece atenção em todas as fases da vida. Na PetMed, o cuidado veterinário é tratado com responsabilidade, respeito e dedicação. Nosso objetivo é incentivar a prevenção, o acompanhamento da saúde e a qualidade de vida dos animais, considerando as necessidades particulares de cada espécie.</p>
+      </div>
+      
+    </div>
+
+
+
+
+ <!-- Formulário de Agendamento -->
+        <form class="appointment-form-ac">
+            
+            <!-- Seção 1: Dados Pessoais -->
+            <div class="form-section-ac">
+                <h3 class="section-title-ac">Informe seus dados</h3>
+                
+                <div class="input-group w-medium-ac">
+                    <label for="nome-completo">Nome completo</label>
+                    <input type="text" id="nome-completo" name="nome-completo" required>
+                </div>
+
+                <div class="input-group w-small-ac">
+                    <label for="cpf">CPF</label>
+                    <input type="text" id="cpf" name="cpf" required>
+                </div>
+
+                <div class="input-group w-small-ac">
+                    <label for="contato">Telefone ou email para contato</label>
+                    <input type="text" id="contato" name="contato" required>
+                </div>
+            </div>
+
+            <!-- Seção 2: Dados do Animal -->
+            <div class="form-section-ac">
+                <h3 class="section-title-ac">Informe os dados do animal</h3>
+
+                <div class="animal-layout-care-ac">
+                    <!-- Coluna Esquerda -->
+                    <div class="col-left-ac">
+                        <div class="input-group-ac">
+                            <label for="nome-animal">Nome</label>
+                            <input type="text" id="nome-animal" name="nome-animal" required>
+                        </div>
+
+                        <div class="input-group-ac">
+                            <label for="idade-animal">Idade</label>
+                            <input type="text" id="idade-animal" name="idade-animal">
+                        </div>
+
+                        <div class="input-group-ac">
+                            <label for="peso-animal">Peso</label>
+                            <input type="text" id="peso-animal" name="peso-animal">
+                        </div>
+
+                        <div class="input-group-ac" style="margin-top: 10px;">
+                            <label class="group-label-ac">Espécie</label>
+                            <div class="options-vertical-ac">
+                                <label><input type="radio" name="especie" value="cachorro"> Cachorro</label>
+                                <label><input type="radio" name="especie" value="gato"> Gato</label>
+                                <label><input type="radio" name="especie" value="coelho"> Coelho</label>
+                                <label><input type="radio" name="especie" value="ave"> Ave</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Coluna Direita (2 perguntas empilhadas) -->
+                    <div class="col-mid-ac">
+                        <div class="input-group-ac">
+                            <label for="condicao-medica">Possui alguma condição médica? Quais?</label>
+                            <textarea id="condicao-medica" name="condicao-medica" placeholder="(Ex: doença crônica, alergia ou limitação física)"></textarea>
+                        </div>
+
+                        <div class="input-group-ac" style="margin-top: 12px;">
+                            <label for="reacao-banho">Como seu pet costuma reagir ao banho ou à manipulação?</label>
+                            <textarea id="reacao-banho" name="reacao-banho" placeholder="(Ex: doença crônica, alergia ou limitação física)"></textarea>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Seção 3: Motivo + Caixa Lateral de Agendamento -->
+            <div class="bottom-split-ac">
+                <div class="reason-col-ac">
+                    <h3 class="section-title-ac">Conte-nos o que seu pet precisa</h3>
+                    <label class="group-label-ac">Qual é o motivo da consulta?</label>
+                    <div class="options-vertical-ac">
+                        <label><input type="radio" name="motivo" value="banho"> Banho e higienização</label>
+                        <label><input type="radio" name="motivo" value="tosa"> Tosa</label>
+                        <label><input type="radio" name="motivo" value="hidratacao"> Hidratação</label>
+                        <label><input type="radio" name="motivo" value="spa"> Spa animal - tudo incluso</label>
+                        <label><input type="radio" name="motivo" value="outro"> Outro motivo</label>
+                    </div>
+                    <div class="input-group-ac" style="margin-top: 10px;">
+                        <textarea name="outro-motivo" placeholder="(Descreva o motivo ou os sintomas observados)"></textarea>
+                    </div>
+                </div>
+
+                <!-- Card Bege de Agendamento -->
+                <div class="schedule-box-ac">
+                    <div class="input-group-ac">
+                        <label for="data-consulta" class="box-title-ac">Agendamento</label>
+                        <input type="text" id="data-consulta" class="pill-input-ac" placeholder="Selecione a data desejada" onfocus="(this.type='date')" onblur="(this.type='text')">
+                    </div>
+
+                    <div class="options-vertical-ac" style="margin: 12px 0;">
+                        <label><input type="radio" name="horario" value="manha"> Manhã (07h - 11h)</label>
+                        <label><input type="radio" name="horario" value="tarde"> Tarde (13h - 18h)</label>
+                        <label><input type="radio" name="horario" value="qualquer"> Qualquer horário</label>
+                    </div>
+
+                    <div class="input-group-ac">
+                        <label for="observacoes" class="box-title-ac">Observações adicionais</label>
+                        <textarea id="observacoes" placeholder="Algum apontamento importante?"></textarea>
+                    </div>
+
+                    <div class="attention-note-ac">
+                        <strong>Atenção!</strong>
+                        <p>O envio deste formulário representa uma solicitação de agendamento. Nossa equipe entrará em contato para confirmar a disponibilidade da data e horário escolhidos.</p>
+                    </div>
+                </div>
+            </div>
+        </form>
+
+        <!-- Termos e Botão Fora do Card Cinza -->
+        <div class="outside-footer-ac">
+            <label class="terms-label-ac">
+                <input type="checkbox" required>
+                <span>Autorizo o uso dos dados fornecidos para fins de contato e agendamento, conforme a política de privacidade.</span>
+            </label>
+            <button type="submit" class="submit-btn-ac">CONFIRMAR AGENDAMENTO</button>
+        </div>
+    </main>
+
+
+  <!-- rodapé -->
+  <footer class="site-footer">
+    <div class="container">
+      <h3>Nos contate!</h3>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <span class="label">Email</span>
+          <span class="value">Bicheetos@gmail.com.br</span>
+        </div>
+        <div class="contact-item">
+          <span class="label">Telefone</span>
+          <span class="value">(+55) 11 90000-0000</span>
+        </div>
+        <div class="contact-item">
+          <span class="label">Whatsapp</span>
+          <span class="value">11 90000-0000</span>
+        </div>
+        <div class="contact-item">
+          <span class="label">Instagram</span>
+          <span class="value">bicheetos_oficial</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
+  

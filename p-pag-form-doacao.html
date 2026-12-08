@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Bicheetos - Cuidados que fazem bem</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body>
+
+
+	<!-- cabeçalho-->
+	<header class="top-header">
+	    <div class="container header-content">
+	      <div class="logo-area">
+
+	        <!-- Caminho ajustado para sair da pasta js e pegar o nome exato do arquivo -->
+	        <img src="assets/img/logo.jpg" alt="Logo Bicheetos" class="logo-icon">
+	        <div class="logo-text">
+	          <h1>Bicheetos</h1>
+	          <span>Cuidados que fazem bem</span>
+	        </div>
+	      </div>
+
+	      <nav class="main-nav">
+	        <a href="#" class="active">Formulário de Doação</a>
+	      </nav>
+	    </div>
+	  </header>
+
+
+
+	  <!-- barra de nav -->
+	  <nav class="sub-nav">
+	    <div class="container">
+	      <ul>
+          <li><a href="index.html">Home</a></li> 
+	        <li><a href="p-produtos.html">Nossos Produtos</a></li>
+          <li><a href="p-petvet.html">Bem-Estar Animal</a></li>
+          <li><a href="p-pag-adocao.html">Adoção de Pets</a></li>
+          <li><a href="p-pag-form-doacao.html">Doação de Pets</a></li>
+	      </ul>
+	    </div>
+	  </nav>
+
+  <div class="topo">
+      
+      <!-- texto comercial -->
+      <div class="comercial-texto">
+        <h1>Vamos aos poucos! Preencha o formulário de inscrição para concluir essa etapa</h1>
+        <p>Sabemos que imprevistos acontecem e que abrir mão de um pet é uma decisão difícil. Nosso objetivo é garantir que essa transição seja feita com amor, responsabilidade e o menor impacto possível para o animal.</p>
+      </div>
+  </div>
+
+
+
+    
+  <img class="banner-doacao" src="assets/img/banner-doacao.jpeg">
+
+  <!-- formulario -->
+  <div class="form-adocao">
+    <h2 class="titulo-form">Informe seus dados</h2>
+    <div class="linha-div"></div>
+
+    <!-- dados pessoais -->
+    <div class="dados-pessoais">
+      
+        <!-- caixa dos dados -->
+        <div class="dados">
+          <br>
+
+          <div class="categoria">
+          <label for="categoria">Nome Completo</label>
+          <input type="text" id="nome" name="nome"/>
+          </div>
+
+          <div class="categoria">
+          <label for="categoria">RG</label>
+          <input type="text" id="rg" name="rg"/>
+          </div>
+
+          <div class="categoria">
+          <label for="categoria">Endereço (Cidade, Bairro, Rua, N*, casa/apto)</label>
+          <input type="text" id="nome" name="nome"/>
+          </div>
+
+          <div class="categoria">
+          <label for="categoria">Telefone ou email para contato</label>
+          <input type="text" id="nome" name="nome"/>
+          </div>
+
+        </div>
+
+        <!-- caixa do adicionar foto -->
+        <div class="foto">
+
+          <h2 class="nome">Carregue uma foto</h2>
+          <div class="quadrado"></div>
+
+        </div> 
+    </div>
+
+    <h2 class="titulo-form">Informe os dados do animal</h2>
+    <div class="linha-div"></div>
+    <!-- parte2 dados do animal -->
+    <div class="dados-animal">
+
+      <!-- primeira coluna dos dados -->
+      <div class="coluna">
+
+          <div class="categoria">
+          <label for="categoria">Nome</label>
+          <input type="text" id="nome" name="nome"/>
+          </div>
+
+          <div class="categoria">
+          <label for="categoria">Data de nascimento</label>
+          <input type="text" id="nome" name="nome"/>
+          </div>
+
+          <div class="categoria">
+          <label for="categoria">Peso</label>
+          <input type="text" id="nome" name="nome"/>
+          </div>
+
+          <div class="categoria">
+          <label for="categoria">Data e espécie</label>
+          <input type="text" id="nome" name="nome"/>
+          </div>
+
+          <label for="categoria"><strong>Sexo</strong></label>
+          <br>
+          <label class="caixa-selecao"> <input type="checkbox" name="tipo" value="femea">Fêmea</label>
+          <br>
+          <label class="caixa-selecao"> <input type="checkbox" name="tipo" value="macho">Macho</label>
+        
+      </div>
+
+      <!-- segunda coluna dos dados -->
+      <div class="coluna">
+
+        <div class="categoria">
+          <label for="categoria">Possui alguma condição médica? Quais</label>
+          <input type="text" id="nome" name="nome" placeholder="(Ex. doença crônica, alergia ou limitação física)" />
+          </div>
+
+          <div class="categoria">
+          <label for="categoria">Tem algum trauma, medo especifico ou é agressivo?</label>
+          <input type="text" id="nome" name="nome"/>
+          </div>
+
+          <div class="categoria">
+          <label for="categoria">Como é a convivência com outros cães, gatos, crianças e etc.?</label>
+          <input type="text" id="nome" name="nome"/>
+          </div>
+        
+      </div>
+
+      <!-- terceira coluna dos dados -->
+      <div class="coluna">
+
+        <div class="categoria">
+        <label for="categoria">Qual é o motivo pela doação do animal</label>
+        <input type="text" id="nome" name="nome"/>
+        </div>
+        
+      </div>
+      
+    </div>
+
+  </div>
+
+
+
+
+
+  <!-- rodapé -->
+  <footer class="site-footer">
+    <div class="container">
+      <h3>Nos contate!</h3>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <span class="label">Email</span>
+          <span class="value">Bicheetos@gmail.com.br</span>
+        </div>
+        <div class="contact-item">
+          <span class="label">Telefone</span>
+          <span class="value">(+55) 11 90000-0000</span>
+        </div>
+        <div class="contact-item">
+          <span class="label">Whatsapp</span>
+          <span class="value">11 90000-0000</span>
+        </div>
+        <div class="contact-item">
+          <span class="label">Instagram</span>
+          <span class="value">bicheetos_oficial</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
+  

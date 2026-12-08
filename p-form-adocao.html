@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Bicheetos - Cuidados que fazem bem</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body>
+
+
+	<!-- cabeçalho-->
+	<header class="top-header">
+	    <div class="container header-content">
+	      <div class="logo-area">
+
+	        <img src="assets/img/logo.jpg" alt="Logo Bicheetos" class="logo-icon">
+	        <div class="logo-text">
+	          <h1>Bicheetos</h1>
+	          <span>Cuidados que fazem bem</span>
+	        </div>
+	      </div>
+
+	      <nav class="main-nav">
+	        <a href="#" class="active">Produtos</a>
+	      </nav>
+	    </div>
+	  </header>
+
+
+
+	  <!-- barra de nav -->
+	  <nav class="sub-nav">
+	    <div class="container">
+	      <ul>
+          <li><a href="index.html">Home</a></li> 
+	        <li><a href="p-produtos.html">Nossos Produtos</a></li>
+          <li><a href="p-petvet.html">Bem-Estar Animal</a></li>
+          <li><a href="p-pag-adocao.html">Adoção de Pets</a></li>
+          <li><a href="p-pag-form-doacao.html">Doação de Pets</a></li>
+	      </ul>
+	    </div>
+	  </nav>
+
+  <div class="topo">
+      
+      <!-- texto comercial -->
+      <div class="comercial-texto">
+        <h1>Vamos aos poucos! Preencha o formulários para concluir essa etapa</h1>
+        <p>Descrição detalhada sobre dados alternativos do animal carente escolhido</p>
+      </div>
+  </div>
+
+
+    
+<!-- conteúdo -->
+  <main class="main-content-fa">
+    <div class="container-fa">
+
+      <!-- Títulos de Introdução -->
+      <section class="intro-headings-fa">
+        <h2>Vamos aos poucos! Preencha o formulário de inscrição para concluir essa etapa</h2>
+        <p>Descrição detalhada sobre dados alternativos do animal carente escolhido</p>
+      </section>
+
+      <!-- Seção Superior: Ficha do Pet + Caixa de Atenção -->
+      <section class="pet-section-fa">
+        
+        <!-- Card do Animal (Luna) -->
+        <div class="pet-card-fa">
+          <div class="pet-top-fa">
+            <img src="assets/img/luna.jpeg" alt="Gata Luna" class="pet-photo-fa">
+            
+            <div class="pet-info-fa">
+              <h3>Luna</h3>
+              <ul class="pet-details-fa">
+                <li><strong>Idade:</strong> 3 anos e 7 meses</li>
+                <li><strong>Data de nascimento:</strong> 21/04/2023</li>
+                <li><strong>Raça:</strong> Não definida</li>
+                <li><strong>Sexo:</strong> Fêmea</li>
+                <li><strong>Peso:</strong> 3,2kg</li>
+                <li><strong>Limitações médicas:</strong> Nenhuma</li>
+              </ul>
+            </div>
+          </div>
+
+          <p class="pet-personality-fa">
+            <strong>Personalidade:</strong> Luna é uma gatinha observadora que prefere locais altos para vigiar o movimento. É muito afetuosa no seu próprio tempo, adorando ronronar assim que ganha um sachê delicioso. Demonstra grande independência, sendo perfeita para quem passa o dia trabalhando fora.
+          </p>
+        </div>
+
+        <!-- Card Lateral de Atenção -->
+        <aside class="attention-box-fa">
+          <p>
+            Atenção! ao fazer o envio do formulário preenchido com todos os dados, o processo de análise das informações será realizado e você terá seu retorno após alguns dias até a liberação do animalzinho adotado!
+          </p>
+        </aside>
+
+      </section>
+
+
+      <!-- formulário -->
+      <section class="form-wrapper-fa">
+        <form action="#" method="POST" class="adoption-form-box-fa">
+          <h3 class="form-header-title">Informe seus dados</h3>
+
+          <div class="form-columns-fa">
+            
+            <!-- Coluna da Esquerda -->
+            <div class="form-col-left-fa">
+              <div class="field-group-fa">
+                <label for="nome">Nome completo</label>
+                <input type="text" id="nome" name="nome" required>
+              </div>
+
+              <div class="field-group-fa">
+                <label for="rg">RG</label>
+                <input type="text" id="rg" name="rg" class="input-medium-fa" required>
+              </div>
+
+              <div class="field-group-fa">
+                <label for="endereco">Endereço (Cidade, Bairro, Rua, N° casa/apto)</label>
+                <input type="text" id="endereco" name="endereco" required>
+              </div>
+
+              <div class="field-group-fa">
+                <label for="contato">Telefone ou email para contato</label>
+                <input type="text" id="contato" name="contato" class="input-medium" required>
+              </div>
+
+              <div class="field-group-fa">
+                <label>Possui outros animais domésticos?</label>
+                <label class="checkbox-label-fa">
+                  <input type="checkbox" name="outros_animais" value="sim"> Sim
+                </label>
+                <input type="text" name="quais_animais" placeholder="Quais?" class="input-medium mt-small-fa">
+              </div>
+
+              <div class="field-group-fa">
+                <label for="saude_animais">Qual é o nível de saúde dos seus animais?</label>
+                <textarea id="saude_animais" name="saude_animais" rows="3" placeholder="(Ex: Vacinas, possui castração, alguma doença e etc.)"></textarea>
+              </div>
+            </div>
+
+
+
+            <div class="vertical-divider-fa"></div>
+
+            <div class="form-col-right-fa">
+              <div class="field-group-fa">
+                <label>Sua casa ou apartamento possui telas nas janelas?</label>
+                <div class="checkbox-stack">
+                  <label class="checkbox-label-fa"><input type="radio" name="telas" value="sim"> Sim</label>
+                  <label class="checkbox-label-fa"><input type="radio" name="telas" value="nao"> Não</label>
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label>Sua casa ou apartamento possui portões fechados?</label>
+                <div class="checkbox-stack-fa">
+                  <label class="checkbox-label-fa"><input type="radio" name="portoes" value="sim"> Sim</label>
+                  <label class="checkbox-label-fa"><input type="radio" name="portoes" value="nao"> Não</label>
+                </div>
+              </div>
+
+              <div class="field-group-fa">
+                <label>Em sua residência vivem crianças? (até 10 anos)</label>
+                <div class="checkbox-stack-fa">
+                  <label class="checkbox-label-fa"><input type="radio" name="criancas" value="sim"> Sim</label>
+                  <label class="checkbox-label-fa"><input type="radio" name="criancas" value="nao"> Não</label>
+                </div>
+              </div>
+
+              <div class="field-group-fa">
+                <label>Sua residência comporta um animal confortavelmente?</label>
+                <div class="checkbox-stack-fa">
+                  <label class="checkbox-label-fa"><input type="radio" name="conforto" value="sim"> Sim</label>
+                  <label class="checkbox-label-fa"><input type="radio" name="conforto" value="nao"> Não</label>
+                </div>
+              </div>
+
+              <div class="field-group-fa">
+                <label for="motivos">Quais são os seus motivos para realizar essa adoção?</label>
+                <textarea id="motivos" name="motivos" rows="3" required></textarea>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Rodapé do Formulário -->
+          <div class="form-bottom-bar-fa">
+            <p class="legal-notice-fa">
+              Prezado tutor, ao confirmar o envio do formulário, você está concordando com os termos de responsabilidade sobre o cuidado e a saúde do animal. Caso contrário, está sujeito à denúncias
+            </p>
+            <button type="submit" class="btn-submit-fa">ENVIAR FORMULÁRIO</button>
+          </div>
+        </form>
+      </section>
+
+    </div>
+  </main>
+
+
+  <!-- rodapé -->
+  <footer class="site-footer">
+    <div class="container">
+      <h3>Nos contate!</h3>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <span class="label">Email</span>
+          <span class="value">Bicheetos@gmail.com.br</span>
+        </div>
+        <div class="contact-item">
+          <span class="label">Telefone</span>
+          <span class="value">(+55) 11 90000-0000</span>
+        </div>
+        <div class="contact-item">
+          <span class="label">Whatsapp</span>
+          <span class="value">11 90000-0000</span>
+        </div>
+        <div class="contact-item">
+          <span class="label">Instagram</span>
+          <span class="value">bicheetos_oficial</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
+  
